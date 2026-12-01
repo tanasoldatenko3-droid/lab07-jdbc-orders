@@ -15,6 +15,6 @@ public final class Database implements ConnectionProvider {
     /** TODO 1. Откройте новое соединение через DriverManager. Не закрывайте его здесь. */
     @Override public Connection openConnection() throws SQLException {
         // TODO 1: реализуйте по методическим указаниям.
-        throw new UnsupportedOperationException("TODO 1");
+        return DriverManager.getConnection(url, user, password);
     }
 }
